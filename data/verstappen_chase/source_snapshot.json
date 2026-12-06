@@ -1,0 +1,223 @@
+{
+  "snapshot_utc": "2026-12-06T15:33:57+00:00",
+  "race_laps": 58,
+  "start_crossing": 36,
+  "sources": {
+    "fia_timing_index": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/abu-dhabi-grand-prix/eventtiming-information",
+    "fia_decisions_index": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Abu%20Dhabi%20Grand%20Prix",
+    "fia_history": "https://www.fia.com/sites/default/files/2026_23_uae_f1_r0_timing_racehistorychart_v01.pdf",
+    "fia_lap_analysis": "https://www.fia.com/sites/default/files/2026_23_uae_f1_r0_timing_racelapanalysis_v01.pdf",
+    "fia_sector_analysis": "https://www.fia.com/sites/default/files/2026_23_uae_f1_r0_timing_racesectoranalysis_v01.pdf",
+    "fia_pit_summary": "https://www.fia.com/sites/default/files/2026_23_uae_f1_r0_timing_racepitstopsummary_v01.pdf",
+    "fia_race_control": "https://www.fia.com/sites/default/files/2026_23_uae_f1_r0_timing_raceracecontrolmessages_v01.pdf",
+    "fia_provisional_classification": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_provisional_race_classification.pdf",
+    "f1_race_report": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
+    "f1_live_blog": "https://www.formula1.com/en/latest/article/live-coverage-formula-1-etihad-airways-abu-dhabi-grand-prix-2026.bJqhgV2xLNhHokMy9mgxx",
+    "f1_live_blog_history": "https://cdn.monterosa.cloud/events/85/8576b78e-bfbe-4579-bc8b-a65af28fbaf1/history.json",
+    "f1_russell_clip": "https://www.formula1.com/en/video/2026-abu-dhabi-grand-prix-verstappen-takes-russell-at-turn-12-for-p4.1883837900342789888",
+    "jessica_steele_app": "https://f1lapsegmentation-production.up.railway.app/"
+  },
+  "fia_classification_document": 56,
+  "fia_classification_status": "Provisional, latest race classification listed in the FIA decision index at the snapshot",
+  "fia_classification": [
+    {
+      "position": 1,
+      "driver_number": 3,
+      "laps": 58,
+      "elapsed": "1:27:36.635"
+    },
+    {
+      "position": 2,
+      "driver_number": 81,
+      "laps": 58,
+      "elapsed": "1:27:38.307"
+    }
+  ],
+  "f1_recap_piastri_gap_s": 1.672,
+  "pit_stops": [
+    {
+      "driver_number": 3,
+      "in_lap": 14,
+      "local_time": "17:24:47",
+      "stop_number": 1,
+      "duration_s": 21.464,
+      "total_s": 21.464
+    },
+    {
+      "driver_number": 81,
+      "in_lap": 34,
+      "local_time": "17:54:55",
+      "stop_number": 1,
+      "duration_s": 21.265,
+      "total_s": 21.265
+    },
+    {
+      "driver_number": 3,
+      "in_lap": 34,
+      "local_time": "17:55:05",
+      "stop_number": 2,
+      "duration_s": 21.884,
+      "total_s": 43.348
+    }
+  ],
+  "deleted_laps": [
+    {
+      "driver_number": 3,
+      "lap": 3,
+      "lap_time": "1:29.220"
+    },
+    {
+      "driver_number": 3,
+      "lap": 30,
+      "lap_time": "1:30.148"
+    },
+    {
+      "driver_number": 81,
+      "lap": 39,
+      "lap_time": "1:43.921"
+    },
+    {
+      "driver_number": 81,
+      "lap": 51,
+      "lap_time": "1:28.653"
+    },
+    {
+      "driver_number": 3,
+      "lap": 54,
+      "lap_time": "1:28.530"
+    }
+  ],
+  "stints": [
+    {
+      "driver_number": 3,
+      "first_lap": 1,
+      "last_lap": 14,
+      "compound": "SOFT",
+      "basis": "F1 live blog starting tyres and FIA pit timing"
+    },
+    {
+      "driver_number": 3,
+      "first_lap": 15,
+      "last_lap": 34,
+      "compound": "MEDIUM",
+      "basis": "F1 live blog lap-15 update and FIA pit timing"
+    },
+    {
+      "driver_number": 3,
+      "first_lap": 35,
+      "last_lap": 58,
+      "compound": "SOFT",
+      "basis": "F1 live blog lap-43 and lap-46 updates and FIA pit timing"
+    },
+    {
+      "driver_number": 81,
+      "first_lap": 1,
+      "last_lap": 34,
+      "compound": "SOFT",
+      "basis": "F1 live blog starting tyres and FIA pit timing"
+    },
+    {
+      "driver_number": 81,
+      "first_lap": 35,
+      "last_lap": 58,
+      "compound": "MEDIUM",
+      "basis": "F1 live blog lap-43 update and FIA pit timing"
+    }
+  ],
+  "vsc_periods": [
+    {
+      "affected_laps": [
+        2
+      ],
+      "deployed_local": "17:05",
+      "ending_local": "17:06",
+      "clear_local": "17:06",
+      "case": "Lindblad"
+    },
+    {
+      "affected_laps": [
+        38,
+        39
+      ],
+      "deployed_local": "18:00",
+      "ending_local": "18:01",
+      "clear_local": "18:02",
+      "case": "Bortoleto"
+    }
+  ],
+  "passes": [
+    {
+      "lap": 41,
+      "passed": "Russell",
+      "driver_number": 63,
+      "basis": "F1 live-blog move, F1 clip and FIA crossing order"
+    },
+    {
+      "lap": 49,
+      "passed": "Antonelli",
+      "driver_number": 12,
+      "basis": "F1 lap-49 live-blog update and FIA crossing order"
+    },
+    {
+      "lap": 53,
+      "passed": "Norris",
+      "driver_number": 1,
+      "basis": "F1 live-blog move and FIA crossing order"
+    },
+    {
+      "lap": 57,
+      "passed": "Piastri",
+      "driver_number": 81,
+      "basis": "F1 race recap and live blog, and FIA crossing order"
+    }
+  ],
+  "other_position_changes_within_pair": [
+    {
+      "lap": 52,
+      "driver": "PIA",
+      "description": "Piastri takes the lead from Norris by the lap-52 crossing during the team order swap reported in the lap-53 update."
+    }
+  ],
+  "f1_live_blog_events": {
+    "both_stop": {
+      "published_at": "2026-12-06T13:56:28Z",
+      "lap_label": "LAP 35/58",
+      "summary": "The lap-35 live update reports Piastri and Verstappen stopping, and the order after they rejoin."
+    },
+    "compound_check": {
+      "published_at": "2026-12-06T14:08:59Z",
+      "lap_label": "LAP 43/58",
+      "summary": "The lap-43 update reports Piastri and Norris on Mediums and Verstappen on Softs."
+    },
+    "russell": {
+      "published_at": "2026-12-06T14:06:42Z",
+      "lap_label": null,
+      "summary": "Verstappen goes past Russell for fourth."
+    },
+    "antonelli": {
+      "published_at": "2026-12-06T14:18:02Z",
+      "lap_label": "LAP 49/58",
+      "summary": "Verstappen gets past Antonelli after a side-by-side exchange."
+    },
+    "norris": {
+      "published_at": "2026-12-06T14:23:36Z",
+      "lap_label": null,
+      "summary": "Verstappen passes Norris after the McLaren order swap."
+    },
+    "piastri": {
+      "published_at": "2026-12-06T14:30:07Z",
+      "lap_label": null,
+      "summary": "Verstappen takes the lead on the penultimate lap."
+    }
+  },
+  "steele_lap_57_display": {
+    "VER": "1:28.048",
+    "PIA": "1:30.009",
+    "basis": "User-provided app readings"
+  },
+  "access_notes": {
+    "openf1": "Public Race session, stints, race control and overtakes requests returned HTTP 401.",
+    "fastf1": "The Formula 1 static timing and tyre streams used by FastF1 returned HTTP 403.",
+    "steele": "Recent mode listed the Race as ready. The Race loading and report requests from this environment returned backend errors, so app segments and reconciliation could not be retrieved."
+  }
+}
