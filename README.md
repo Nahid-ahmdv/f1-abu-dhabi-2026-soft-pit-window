@@ -2,7 +2,7 @@
 
 *A pre-race Formula 1 strategy analysis of Red Bull’s unused Softs and its fight with McLaren for third in the 2026 Constructors’ Championship.*
 
-Read the full article on Medium. [coming soon]
+Read the full article on Medium. [How Early Can You Pit for Softs in Abu Dhabi?](https://medium.com/@nahid.nm57/how-early-can-you-pit-for-softs-in-abu-dhabi-85a02a0b9209)
 
 ## Project overview
 
